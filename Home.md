@@ -18,7 +18,6 @@
 - Repository
 
 ## Структура БД  
-**TODO: нарисовать полную диаграмму, со всеми полями и зависимостями**  
 ![image](https://github.com/user-attachments/assets/0dcaa791-5df1-4a51-b3fc-df1edb4f6266)
 
 
